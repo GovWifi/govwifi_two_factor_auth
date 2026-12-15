@@ -1,3 +1,7 @@
+Version 1.0.5
+
+Update dependent gems (sqlite3 2.10.2 for GHSA-4fqr-96q8-xrfx / CVE-2026-128084)
+
 Version 1.0.3
 
 Update dependent gems
